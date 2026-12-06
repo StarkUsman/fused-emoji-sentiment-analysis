@@ -1,0 +1,155 @@
+[     6.7s stderr] 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+[     6.7s stderr] 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+[     6.7s stderr] 0.00s - to python to disable frozen modules.
+[     6.7s stderr] 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[     7.2s stderr] 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+[     7.2s stderr] 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+[     7.2s stderr] 0.00s - to python to disable frozen modules.
+[     7.2s stderr] 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[    23.0s stdout] Kaggle: True | smoke test: False
+[    68.8s stdout] nltk          3.9.1
+[    68.8s stdout] sklearn       1.6.1
+[    68.8s stdout] imblearn      0.14.2
+[    68.8s stdout] gensim        4.4.0
+[    68.8s stdout] torch         2.11.0+cu130
+[    68.8s stdout] transformers  5.20.2
+[    68.8s stdout] mlflow        3.18.0
+[    69.7s stdout] device: cuda | BERT: {'model_name': 'bert-base-uncased', 'max_len': 80, 'batch_size': 16, 'epochs': 10, 'lr': 3e-05, 'optimizer': 'Adam'}
+[    74.3s stdout] tracking uri: sqlite:////kaggle/working/mlflow/mlflow.db
+[    74.5s stdout] (14640, 5)
+[    74.5s stdout] airline_sentiment
+[    74.5s stdout] negative    9178
+[    74.5s stdout] neutral     3099
+[    74.5s stdout] positive    2363
+[    74.5s stdout] Name: count, dtype: int64
+[    74.6s stdout] tweets with emoji: 493 | with emoticon: 355 | either: 842 (5.8%)
+[    75.2s stdout] emoji dictionary sizes -> in-built: 1655 | EMOJIXT-style: 242
+[    75.2s stdout] distinct emojis in data: 123 | covered by in-built: 117 | covered by EMOJIXT-style: 117
+[    89.9s stdout] ML    train 11712 | test 2928
+[    89.9s stdout] BERT  train 11712 | val 1464 | test 1464
+[    98.2s stdout] SVM-tfidf-V1           acc=0.7923 macroF1=0.7170
+[   106.7s stdout] LR-tfidf-V1            acc=0.7951 macroF1=0.7107
+[   122.2s stdout] RF-tfidf-V1            acc=0.7869 macroF1=0.7074
+[   127.6s stdout] MNB-tfidf-V1           acc=0.7059 macroF1=0.5134
+[   139.2s stdout] SVM-w2v-V1             acc=0.7411 macroF1=0.6137
+[   149.5s stdout] LR-w2v-V1              acc=0.7394 macroF1=0.6202
+[   171.3s stdout] RF-w2v-V1              acc=0.7452 macroF1=0.6342
+[   175.8s stdout] MNB-w2v-V1             acc=0.6735 macroF1=0.4781
+[   181.9s stdout] SVM-tfidf-V2           acc=0.7807 macroF1=0.7097
+[   190.9s stdout] LR-tfidf-V2            acc=0.7852 macroF1=0.7192
+[   216.1s stdout] RF-tfidf-V2            acc=0.7842 macroF1=0.7159
+[   222.6s stdout] MNB-tfidf-V2           acc=0.7763 macroF1=0.7045
+[   244.3s stdout] SVM-w2v-V2             acc=0.7049 macroF1=0.6587
+[   263.3s stdout] LR-w2v-V2              acc=0.6909 macroF1=0.6476
+[   301.5s stdout] RF-w2v-V2              acc=0.7346 macroF1=0.6608
+[   306.1s stdout] MNB-w2v-V2             acc=0.5786 macroF1=0.5099
+[   312.2s stdout] SVM-tfidf-V3           acc=0.7811 macroF1=0.7100
+[   324.3s stdout] LR-tfidf-V3            acc=0.7855 macroF1=0.7188
+[   349.4s stdout] RF-tfidf-V3            acc=0.7831 macroF1=0.7157
+[   355.1s stdout] MNB-tfidf-V3           acc=0.7746 macroF1=0.7022
+[   375.1s stdout] SVM-w2v-V3             acc=0.7056 macroF1=0.6593
+[   392.4s stdout] LR-w2v-V3              acc=0.6919 macroF1=0.6470
+[   431.4s stdout] RF-w2v-V3              acc=0.7367 macroF1=0.6671
+[   436.0s stdout] MNB-w2v-V3             acc=0.6066 macroF1=0.5459
+[   443.4s stdout] logged RF model for RF-tfidf-V1
+[   444.7s stdout] SVM-tfidf-V1+SMOTE     acc=0.7746 macroF1=0.7017
+[   449.9s stdout] LR-tfidf-V1+SMOTE      acc=0.7821 macroF1=0.7132
+[   475.0s stdout] RF-tfidf-V1+SMOTE      acc=0.7814 macroF1=0.7118
+[   475.7s stdout] MNB-tfidf-V1+SMOTE     acc=0.7756 macroF1=0.7047
+[   476.2s stdout] SVM-tfidf-V2-noSMOTE   acc=0.7944 macroF1=0.7206
+[   481.6s stdout] LR-tfidf-V2-noSMOTE    acc=0.7958 macroF1=0.7110
+[   496.7s stdout] RF-tfidf-V2-noSMOTE    acc=0.7855 macroF1=0.7051
+[   497.1s stdout] MNB-tfidf-V2-noSMOTE   acc=0.7114 macroF1=0.5273
+[   497.6s stdout] SVM-tfidf-V3-noSMOTE   acc=0.7941 macroF1=0.7181
+[   502.7s stdout] LR-tfidf-V3-noSMOTE    acc=0.7944 macroF1=0.7078
+[   517.7s stdout] RF-tfidf-V3-noSMOTE    acc=0.7876 macroF1=0.7057
+[   517.9s stdout] MNB-tfidf-V3-noSMOTE   acc=0.7083 macroF1=0.5197
+[   519.5s stdout] SVM-tfidf-V2-LEAKY       acc=0.8820 macroF1=0.8827
+[   525.1s stdout] LR-tfidf-V2-LEAKY        acc=0.8460 macroF1=0.8470
+[   560.8s stdout] RF-tfidf-V2-LEAKY        acc=0.8976 macroF1=0.8976
+[   561.6s stdout] MNB-tfidf-V2-LEAKY       acc=0.8264 macroF1=0.8249
+[   563.0s stdout] SVM-tfidf-V3-LEAKY       acc=0.8829 macroF1=0.8836
+[   568.3s stdout] LR-tfidf-V3-LEAKY        acc=0.8471 macroF1=0.8481
+[   604.0s stdout] RF-tfidf-V3-LEAKY        acc=0.8978 macroF1=0.8977
+[   604.7s stdout] MNB-tfidf-V3-LEAKY       acc=0.8320 macroF1=0.8307
+[   606.9s stderr] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   606.9s stderr] 
+[   606.9s stderr] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   606.9s stderr] WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   606.9s stderr] 
+[   606.9s stderr] WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   687.7s stdout] BERT-V1 epoch  1: train_loss=0.4760 train_acc=0.8146 val_loss=0.4015 val_acc=0.8443 val_macroF1=0.7969
+[   756.3s stdout] BERT-V1 epoch  2: train_loss=0.2810 train_acc=0.8973 val_loss=0.4637 val_acc=0.8238 val_macroF1=0.7775
+[   824.3s stdout] BERT-V1 epoch  3: train_loss=0.1531 train_acc=0.9466 val_loss=0.5693 val_acc=0.8299 val_macroF1=0.7794
+[   892.4s stdout] BERT-V1 epoch  4: train_loss=0.0882 train_acc=0.9707 val_loss=0.6338 val_acc=0.8258 val_macroF1=0.7790
+[   960.5s stdout] BERT-V1 epoch  5: train_loss=0.0672 train_acc=0.9800 val_loss=0.6904 val_acc=0.8231 val_macroF1=0.7740
+[  1028.6s stdout] BERT-V1 epoch  6: train_loss=0.0527 train_acc=0.9816 val_loss=0.7943 val_acc=0.8340 val_macroF1=0.7791
+[  1096.6s stdout] BERT-V1 epoch  7: train_loss=0.0400 train_acc=0.9870 val_loss=0.8411 val_acc=0.8279 val_macroF1=0.7674
+[  1164.7s stdout] BERT-V1 epoch  8: train_loss=0.0508 train_acc=0.9834 val_loss=0.7604 val_acc=0.8286 val_macroF1=0.7725
+[  1232.7s stdout] BERT-V1 epoch  9: train_loss=0.0339 train_acc=0.9891 val_loss=0.8499 val_acc=0.8320 val_macroF1=0.7816
+[  1300.8s stdout] BERT-V1 epoch 10: train_loss=0.0331 train_acc=0.9896 val_loss=1.0051 val_acc=0.8258 val_macroF1=0.7636
+[  1302.6s stdout] BERT-V1: TEST acc=0.8531 macroF1=0.8051 (best epoch 1)
+[  1434.3s stdout] BERT-V2 epoch  1: train_loss=0.3827 train_acc=0.8573 val_loss=0.5378 val_acc=0.8081 val_macroF1=0.7737
+[  1561.5s stdout] BERT-V2 epoch  2: train_loss=0.1305 train_acc=0.9590 val_loss=0.5679 val_acc=0.8449 val_macroF1=0.7967
+[  1688.9s stdout] BERT-V2 epoch  3: train_loss=0.0680 train_acc=0.9798 val_loss=0.7270 val_acc=0.8361 val_macroF1=0.7816
+[  1815.9s stdout] BERT-V2 epoch  4: train_loss=0.0480 train_acc=0.9848 val_loss=0.7792 val_acc=0.8286 val_macroF1=0.7822
+[  1942.7s stdout] BERT-V2 epoch  5: train_loss=0.0377 train_acc=0.9883 val_loss=1.0114 val_acc=0.8019 val_macroF1=0.7616
+[  2069.5s stdout] BERT-V2 epoch  6: train_loss=0.0340 train_acc=0.9886 val_loss=0.9167 val_acc=0.8320 val_macroF1=0.7757
+[  2196.4s stdout] BERT-V2 epoch  7: train_loss=0.0321 train_acc=0.9899 val_loss=0.8533 val_acc=0.8272 val_macroF1=0.7815
+[  2323.2s stdout] BERT-V2 epoch  8: train_loss=0.0298 train_acc=0.9902 val_loss=0.7634 val_acc=0.8306 val_macroF1=0.7873
+[  2450.1s stdout] BERT-V2 epoch  9: train_loss=0.0271 train_acc=0.9919 val_loss=0.9620 val_acc=0.8169 val_macroF1=0.7657
+[  2577.0s stdout] BERT-V2 epoch 10: train_loss=0.0250 train_acc=0.9922 val_loss=0.9473 val_acc=0.8258 val_macroF1=0.7656
+[  2578.8s stdout] BERT-V2: TEST acc=0.8333 macroF1=0.7769 (best epoch 2)
+[  2711.2s stdout] BERT-V3 epoch  1: train_loss=0.3819 train_acc=0.8580 val_loss=0.5387 val_acc=0.7821 val_macroF1=0.7555
+[  2838.1s stdout] BERT-V3 epoch  2: train_loss=0.1265 train_acc=0.9609 val_loss=0.6192 val_acc=0.8320 val_macroF1=0.7838
+[  2965.0s stdout] BERT-V3 epoch  3: train_loss=0.0668 train_acc=0.9796 val_loss=0.7242 val_acc=0.8456 val_macroF1=0.7953
+[  3091.8s stdout] BERT-V3 epoch  4: train_loss=0.0481 train_acc=0.9856 val_loss=0.8196 val_acc=0.8361 val_macroF1=0.7856
+[  3218.4s stdout] BERT-V3 epoch  5: train_loss=0.0459 train_acc=0.9856 val_loss=0.8171 val_acc=0.8436 val_macroF1=0.7920
+[  3345.1s stdout] BERT-V3 epoch  6: train_loss=0.0375 train_acc=0.9883 val_loss=0.7767 val_acc=0.8415 val_macroF1=0.7917
+[  3471.6s stdout] BERT-V3 epoch  7: train_loss=0.0289 train_acc=0.9912 val_loss=0.9524 val_acc=0.8204 val_macroF1=0.7784
+[  3598.1s stdout] BERT-V3 epoch  8: train_loss=0.0293 train_acc=0.9908 val_loss=0.9534 val_acc=0.8197 val_macroF1=0.7744
+[  3724.5s stdout] BERT-V3 epoch  9: train_loss=0.0276 train_acc=0.9916 val_loss=1.1169 val_acc=0.7985 val_macroF1=0.7526
+[  3851.0s stdout] BERT-V3 epoch 10: train_loss=0.0266 train_acc=0.9915 val_loss=1.0283 val_acc=0.8258 val_macroF1=0.7654
+[  3852.8s stdout] BERT-V3: TEST acc=0.8286 macroF1=0.7760 (best epoch 3)
+[  3985.7s stdout] BERT-V3-LEAKY epoch  1: train_loss=0.4124 train_acc=0.8440 val_loss=0.2603 val_acc=0.9085 val_macroF1=0.9082
+[  4113.7s stdout] BERT-V3-LEAKY epoch  2: train_loss=0.1571 train_acc=0.9489 val_loss=0.2182 val_acc=0.9303 val_macroF1=0.9298
+[  4241.8s stdout] BERT-V3-LEAKY epoch  3: train_loss=0.0798 train_acc=0.9749 val_loss=0.2086 val_acc=0.9393 val_macroF1=0.9391
+[  4369.7s stdout] BERT-V3-LEAKY epoch  4: train_loss=0.0591 train_acc=0.9825 val_loss=0.2316 val_acc=0.9433 val_macroF1=0.9430
+[  4497.9s stdout] BERT-V3-LEAKY epoch  5: train_loss=0.0498 train_acc=0.9847 val_loss=0.2261 val_acc=0.9415 val_macroF1=0.9410
+[  4625.9s stdout] BERT-V3-LEAKY epoch  6: train_loss=0.0379 train_acc=0.9883 val_loss=0.2734 val_acc=0.9437 val_macroF1=0.9433
+[  4753.9s stdout] BERT-V3-LEAKY epoch  7: train_loss=0.0395 train_acc=0.9872 val_loss=0.3378 val_acc=0.9335 val_macroF1=0.9328
+[  4881.5s stdout] BERT-V3-LEAKY epoch  8: train_loss=0.0329 train_acc=0.9890 val_loss=0.2457 val_acc=0.9470 val_macroF1=0.9466
+[  5009.4s stdout] BERT-V3-LEAKY epoch  9: train_loss=0.0277 train_acc=0.9907 val_loss=0.2242 val_acc=0.9531 val_macroF1=0.9529
+[  5137.3s stdout] BERT-V3-LEAKY epoch 10: train_loss=0.0339 train_acc=0.9882 val_loss=0.2300 val_acc=0.9539 val_macroF1=0.9539
+[  5140.2s stdout] BERT-V3-LEAKY: TEST acc=0.9524 macroF1=0.9524 (best epoch 10)
+[  5145.9s stdout] registered emoji-sentiment-bert v1 (V1) as @champion
+[  5145.9s stdout] registered emoji-sentiment-classical v1 (LR-tfidf-V1, acc=0.7951) as @champion
+[  5145.9s stderr] Successfully registered model 'emoji-sentiment-bert'.
+[  5145.9s stderr] Created version '1' of model 'emoji-sentiment-bert'.
+[  5145.9s stderr] Successfully registered model 'emoji-sentiment-classical'.
+[  5145.9s stderr] Created version '1' of model 'emoji-sentiment-classical'.
+[  5145.9s stderr] 
+[  5145.9s stderr] Successfully registered model 'emoji-sentiment-bert'.
+[  5145.9s stderr] Created version '1' of model 'emoji-sentiment-bert'.
+[  5145.9s stderr] Successfully registered model 'emoji-sentiment-classical'.
+[  5145.9s stderr] Created version '1' of model 'emoji-sentiment-classical'.
+[  5146.7s stdout] Paper Table 2 rows whose F1 is inconsistent with its own precision/recall:
+[  5146.7s stdout] RF-V1 positive: reported F1=0.6, 2PR/(P+R)=0.72
+[  5146.7s stdout] RF-V1 negative: reported F1=0.83, 2PR/(P+R)=0.73
+[  5146.7s stdout] MNB-V3 negative: reported F1=0.85, 2PR/(P+R)=0.78
+[  5146.7s stdout] MNB-V3 neutral: reported F1=0.78, 2PR/(P+R)=0.75
+[  5146.7s stdout] BERT-V3 neutral: reported F1=0.89, 2PR/(P+R)=0.91
+[  5147.1s stdout] Test tweets containing emojis/emoticons: 176 of 2928 (6.0%)
+[  5177.0s stdout] ['__notebook__.ipynb', 'ablation_accuracy.csv', 'all_results.csv', 'comparison_vs_paper.csv', 'emojixt_custom.json', 'mlflow_store.zip']
+[  5183.0s stderr] /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+[  5183.0s stderr]   cells[i][c] = re.sub('\\\\\|', '|', cell)
+[  5183.1s stderr] /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+[  5183.1s stderr]   text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[  5183.9s stderr] [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[  5184.1s stderr] [NbConvertApp] Writing 387067 bytes to __notebook__.ipynb
+[  5186.7s stderr] [NbConvertApp] Converting notebook __notebook__.ipynb to html
+[  5187.4s stderr] [NbConvertApp] Support files will be in __results___files/
+[  5187.4s stderr] [NbConvertApp] Making directory __results___files
+[  5187.4s stderr] [NbConvertApp] Making directory __results___files
+[  5187.4s stderr] [NbConvertApp] Making directory __results___files
+[  5187.4s stderr] [NbConvertApp] Writing 577138 bytes to __results__.html

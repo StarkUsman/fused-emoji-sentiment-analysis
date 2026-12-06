@@ -1,0 +1,18 @@
+# credentials - never commit
+kaggle.json
+.env
+
+# MLflow stores / run outputs (large; browse locally with `mlflow ui`)
+mlruns/
+mlartifacts/
+mlflow/
+*.db
+mlflow_store.zip
+kaggle_output/
+work/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
